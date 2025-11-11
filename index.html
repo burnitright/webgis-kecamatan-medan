@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <title>WebGIS Wilayah Kota Medan dan Tookee Coffee</title>
+  <title>WebGIS Kecamatan Kota Medan</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
   <style>
@@ -289,7 +289,7 @@ body {
     var layerKecamatanMedan = L.layerGroup();
 
     // Batas Kota Medan
-    fetch('data/kota_medan.geojson')
+    fetch('data/Kota_Medan.geojson')
       .then(res => res.json())
       .then(boundary => {
         L.geoJSON(boundary, {
@@ -399,3 +399,4 @@ document.getElementById('close-disclaimer').addEventListener('click', function()
   </script>
 </body>
 </html>
+
